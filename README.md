@@ -93,8 +93,12 @@ All 27 live in the works index, filterable by discipline.
 
 网站留言板　[tianjinhan.com/message](https://tianjinhan.com/message)　｜　邮箱　[hi@tianjinhan.com](mailto:hi@tianjinhan.com)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tianjinhan&label=%E8%AE%BF%E9%97%AE&color=8FA98A&style=flat-square" alt="visits">
-</p>
+---
 
 <p align="center">把数学融入艺术，把生活写成记录。<br>Turn maths into art, and life into record.</p>
+
+<p align="center">
+  <img height="26" src="https://komarev.com/ghpvc/?username=tianjinhan&label=VISITS&color=8FA98A&style=for-the-badge" alt="visits">
+  &nbsp;
+  <img height="26" src="https://img.shields.io/github/last-commit/tianjinhan/tianjinhan?style=for-the-badge&label=UPDATED&color=C6B79A&labelColor=555555" alt="updated">
+</p>
