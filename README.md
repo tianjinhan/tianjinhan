@@ -74,9 +74,19 @@ All 27 live in the works index, filterable by discipline.
   <img src="https://skillicons.dev/icons?i=git,github,vscode,blender,figma,latex,markdown" alt="Git, GitHub, VS Code, Blender, Figma, LaTeX, Markdown">
 </p>
 
-写页面这件事，手上其实就三样：VS Code 里敲 HTML/CSS/JS，Figma 里先把版式定下来，Three.js 和 Blender 负责让它立起来。数据和图形交给 Python——NumPy 算，Matplotlib 与 Pillow 出图，OpenCV 处理视频，先在 Jupyter 里跑通，再搬进能重复跑的脚本。工程侧没什么花活：Git 存版本，GitHub Actions 跑检查，ESLint 与 Prettier 管格式，pytest 盯那几个容易算错的函数，Chrome DevTools 一条条看请求。上线是自己的服务器：rsync 推过去，nginx 接住，ffmpeg 压图压动图，fonttools 按页裁字体，sitemap 由脚本生成，最后一条命令自检。产品那边习惯用 Notion 记需求、Linear 排队、FigJam 画流程，Sketch 与 Illustrator 补细节。正在补的是 C++、数据结构，和一点后端——Node 配 PostgreSQL，先求跑得动，再求讲得清。
+<p>前端：手写 HTML/CSS/JS；Figma 定版式；Three.js + Blender 做 3D 呈现。<br>
+数据与图形：Python，NumPy 计算、Matplotlib/Pillow 出图、OpenCV 处理视频；Jupyter 验证后固化为可重复脚本。<br>
+工程：Git 管理版本，GitHub Actions 跑检查，ESLint/Prettier 统一格式，pytest 覆盖易错函数，Chrome DevTools 逐请求排查。<br>
+部署：自有服务器，rsync 推送、nginx 提供服务；ffmpeg 压缩图片与动图，fonttools 按页裁剪字体，脚本生成 sitemap，一条命令完成自检。<br>
+协作：Notion 记需求、Linear 管队列、FigJam 理流程、Sketch/Illustrator 补细节。<br>
+在学：C++、数据结构、Node/PostgreSQL 后端；先保证可运行，再补原理说明。</p>
 
-Pages start in VS Code: HTML/CSS/JS by hand, the layout settled in Figma first, Three.js and Blender to make it stand up. Data and graphics go to Python — NumPy for the maths, Matplotlib and Pillow for the pictures, OpenCV when there is video, all proved out in Jupyter before it becomes a script I can run again. Engineering is nothing fancy: Git keeps the versions, GitHub Actions runs the checks, ESLint and Prettier keep formatting honest, pytest guards the few functions that are easy to get wrong, and Chrome DevTools gets read request by request. Deploys land on my own server: rsync pushes, nginx serves, ffmpeg squeezes images and GIFs, fonttools trims fonts page by page, a script writes the sitemap, and one command checks the result. On the product side I reach for Notion to hold requirements, Linear to keep the queue, FigJam to sketch flows, and Sketch or Illustrator for fine detail. What I am filling in now: C++, data structures, and a little backend — Node with PostgreSQL — first so it runs, then so I can explain why.
+<p>Front end: hand-written HTML/CSS/JS; layout settled in Figma; Three.js + Blender for the 3D.<br>
+Data and graphics: Python — NumPy for computation, Matplotlib/Pillow for images, OpenCV for video; validated in Jupyter, then frozen into repeatable scripts.<br>
+Engineering: Git for versions, GitHub Actions for checks, ESLint/Prettier for formatting, pytest over the error-prone functions, Chrome DevTools to trace requests one by one.<br>
+Deploy: my own server — rsync pushes, nginx serves; ffmpeg compresses images and GIFs, fonttools trims fonts page by page, a script generates the sitemap, one command runs the self-check.<br>
+Collaboration: Notion for requirements, Linear for the queue, FigJam for flows, Sketch/Illustrator for detail.<br>
+Learning: C++, data structures, a Node/PostgreSQL backend; make it run first, then explain the why.</p>
 
 <p><img src="assets/head/writing.png" height="33" alt="也写东西 Also writing"></p>
 
