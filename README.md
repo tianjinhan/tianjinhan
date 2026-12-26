@@ -10,7 +10,7 @@
   <a href="mailto:hi@tianjinhan.com"><img src="https://img.shields.io/badge/Email-hi%40tianjinhan.com-6E8A69?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p><img src="assets/head/hello.png" height="38" alt="你好，我是田锦涵 Hi, I'm Jinhan"></p>
+<p><img src="assets/head/hello.png" height="38" alt="你好，我是田锦涵 Hi, I'm Jinhan Tian"></p>
 
 上音实验附中 2025 级高中生，在上海。日常做三件事：把数学讲成能看懂的东西，把音乐写成能听的东西，把想法做成能点开的网页。
 
