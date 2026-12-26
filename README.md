@@ -10,7 +10,7 @@
   <a href="mailto:hi@tianjinhan.com"><img src="https://img.shields.io/badge/Email-hi%40tianjinhan.com-6E8A69?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-### 你好，我是田锦涵 👋　Hi, I'm Jinhan
+### 你好，我是田锦涵　Hi, I'm Jinhan
 
 上音实验附中 2025 级高中生，在上海。日常做三件事：把数学讲成能看懂的东西，把音乐写成能听的东西，把想法做成能点开的网页。
 
@@ -25,48 +25,64 @@
 ### 🔭 最近在做什么　Now
 
 - **音数之境 MusicMath Realm**　把一次唱歌拆成能自己读懂的可解释图，里面跑 FFT、二面体群和效价—唤醒度模型　｜　*Turning one sung line into an interpretable map of pitch and emotion.*
-- **弈境 Go Realm**　能真正落子的网页围棋，本地与异地都能下　｜　*A Go board you can actually play on, solo or online.*
-- **Before the Snow**　原创器乐作品，GarageBand 编曲，总谱按 A4 交响乐谱惯例排　｜　*An original instrumental, arranged in GarageBand, engraved to orchestral conventions.*
-
-### 🖼 作品墙　Works
-
-<p align="center">
-  <img src="assets/works-wall.png" width="100%" alt="胡桃夹子、小王子、作品集、弈境 四张真实页面截图">
-</p>
-
-<sub>以上四张是站上真实页面的截图，不是效果图。　Screenshots of the real pages, not mockups.</sub>
+- **弈境 Go Realm**　能真正落子的网页围棋，完整提子、气、打劫规则与三档启发式 AI　｜　*A Go board you can actually play on, solo or online.*
+- **Before the Snow**　原创器乐作品，GarageBand 编曲，总谱按 A4 交响乐谱惯例排　｜　*An original instrumental, engraved to orchestral conventions.*
 
 ### 📌 代表作品　Selected works
 
-| 作品　Work | 是什么　What it is |
-| --- | --- |
-| [胡桃夹子与四个王国](https://tianjinhan.com/nutcracker/)<br><sub>The Nutcracker and the Four Realms</sub> | 十二段奇遇的 3D 互动叙事，程序化角色与场景<br><sub>Twelve realms of 3D storytelling, procedural characters and sets.</sub> |
-| [小王子 · 星辰之旅](https://tianjinhan.com/littleprince/)<br><sub>The Little Prince: Among the Stars</sub> | 八章 3D 复刻，中英双语<br><sub>Eight chapters, rebuilt in 3D, bilingual.</sub> |
-| [音数之境](https://tianjinhan.com/musicmath/)<br><sub>MusicMath Realm</sub> | 用傅里叶变换听见音色，用伯恩赛德引理数清旋律结构<br><sub>Hearing timbre through Fourier, counting melody with Burnside.</sub> |
-| [弈境](https://tianjinhan.com/go/)<br><sub>Go Realm</sub> | 9 路、13 路、19 路，与人或 AI 对弈<br><sub>9×9 to 19×19, against a friend or an AI.</sub> |
-| [Before the Snow](https://tianjinhan.com/music)<br><sub>原创器乐 Original instrumental</sub> | 4′17″ 的纯音乐，写一场从未来到的雪<br><sub>Four minutes seventeen seconds, waiting for snow that never falls.</sub> |
+**数学与算法　Math & Algorithms**
 
-### 🧩 27 个互动项目　27 projects
+- **[音数之境 MusicMath Realm](https://tianjinhan.com/musicmath/)**　傅里叶变换听见音色，伯恩赛德引理数清旋律，再映射到效价—唤醒度平面
+- **[华夏数韵 · 数学星河](https://tianjinhan.com/huaxia/)**　输入名字得到藏头诗，点开祖冲之、刘徽、秦九韶走进割圆术与大衍求一术
+- **[弈境 · 围棋 Go Realm](https://tianjinhan.com/go/)**　9／13／19 路棋盘，禁自杀、打劫、全局同形都实现了
+- **[星际迷宫 · 夺宝航线](https://tianjinhan.com/starhunt/)**　六十一格六边形音乐厅，三个声源沿六个方向送声
+- **[指尖 · 点出来的舆图](https://tianjinhan.com/fingertip/)**　输入地名，391 座地级市一块块染成朱色
+- **[猜铁上海 · Metro Guess](https://tianjinhan.com/metro/)**　每天一个地铁站，六次机会，六条线索
 
-从 3D 场景到声音实验，每个都能直接在浏览器里打开，全部收在[作品页](https://tianjinhan.com/works)。
+**3D 与互动叙事　3D & Narrative**
 
-<sub>From 3D scenes to sound experiments, every one opens in the browser. All 27 live in the works index.</sub>
+- **[在上海的一天 A Day in Shanghai](https://tianjinhan.com/popupbook/)**　十四幕水彩纸雕立体书，翻页时纸会压平、卷曲、层层弹起
+- **[小王子 · 星辰之旅](https://tianjinhan.com/littleprince/)**　走进 B-612，替玫瑰找水，清扫火山
+- **[胡桃夹子与四个王国](https://tianjinhan.com/nutcracker/)**　排七步捕鼠机关，答三问取得星形钥匙
+- **[爱丽丝 · 梦游仙境](https://tianjinhan.com/aliceinwonderland/)**　跟着怀表白兔跳进兔子洞，亲手触发十二段奇遇
+- **[湖畔的玻璃花房](https://tianjinhan.com/glasshouse/)**　能走进去的 3D 水彩花园，26 种花草可亲手种下
+
+**声音与音乐　Sound & Music**
+
+- **[Before the Snow](https://tianjinhan.com/music)**　4′17″ 纯音乐，写一场从未来到的雪
+- **[听砂 Cymatics](https://tianjinhan.com/cymatics/)**　一块金属板、一点细砂、一个音，砂粒自己排成对称花纹
+- **[织声 Soundweave](https://tianjinhan.com/soundweave/)**　在格子里放下音符，它长成一幅画
+- **[声窟 The Vault](https://tianjinhan.com/shengku/)**　把录音交出去，它变成一座得提着灯走的石窟
+- **[反相 ANTIPHASE](https://tianjinhan.com/antiphase/)**　晚班四小时切成十六格，靠墙喘口气也算一格
+
+**AI 与科普　AI & Science**
+
+- **[数字年轮 · 计算与网络简史](https://tianjinhan.com/digitrail/)**　五十五个节点，从帕斯卡的齿轮加法器到口袋里的这块玻璃
+- **[辩台 · 每日一题](https://tianjinhan.com/debate/)**　和一个会出招的对手辩三轮，交卷后给一份判词
+
+27 部作品全集在[作品页](https://tianjinhan.com/works)，从数学、音乐到设计、游戏，按门类筛选。
+
+<sub>All 27 live in the works index, filterable by discipline.</sub>
 
 ### 🛠 真正在用的　Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode,figma" alt="Python, JavaScript, HTML, CSS, Git, GitHub, VS Code, Figma">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,threejs,tailwind,nodejs" alt="Python, JavaScript, HTML, CSS, Three.js, Tailwind, Node.js">
 </p>
 
-网页是手写 HTML/CSS/JS，数据处理与图形用 Python，音乐在 GarageBand 里做，排版交给 CSS 和 InDesign。没有框架堆栈，够用就好。
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,blender,figma,latex,markdown" alt="Git, GitHub, VS Code, Blender, Figma, LaTeX, Markdown">
+</p>
 
-<sub>Hand-written HTML/CSS/JS, Python for data and graphics, GarageBand for music, CSS and InDesign for typography. No framework stack, just enough.</sub>
+网页是手写 HTML/CSS/JS，3D 用 Three.js 搭，数据与图形用 Python，交互按需上 Node 与 Tailwind；画面在 Figma 和 Blender 里做，排版靠 CSS 与 LaTeX，音乐在 GarageBand 与 Web Audio 里生成。
+
+<sub>Hand-written HTML/CSS/JS with Three.js for 3D, Python for data and graphics, Node and Tailwind when a page needs them. Figma and Blender for visuals, CSS and LaTeX for typography, GarageBand and Web Audio for sound.</sub>
 
 ### ✍️ 也写东西　Also writing
 
-- 小说、随笔与知乎回答 → [写作](https://tianjinhan.com/writing)<br><sub>Fiction, essays, Zhihu answers</sub>
-- 短句与札记 → [随想](https://tianjinhan.com/thoughts)<br><sub>Notes and fragments</sub>
-- 校园活动与志愿现场 → [生活](https://tianjinhan.com/life)<br><sub>Campus, volunteering, the everyday</sub>
+- 小说、随笔与知乎回答 → [写作](https://tianjinhan.com/writing)　<sub>Fiction, essays, Zhihu answers</sub>
+- 短句与札记 → [随想](https://tianjinhan.com/thoughts)　<sub>Notes and fragments</sub>
+- 校园活动与志愿现场 → [生活](https://tianjinhan.com/life)　<sub>Campus, volunteering, the everyday</sub>
 
 ### 📫 找到我　Contact
 

@@ -1,57 +1,46 @@
 <!doctype html><html><head><meta charset="utf-8"><style>
   html,body{margin:0;padding:0}
-  body{width:1280px;height:340px;background:#FBF8F1;overflow:hidden;position:relative;
-       font-family:"Songti SC","STSong",serif}
-  h1{position:absolute;left:74px;top:44px;margin:0;font-size:86px;letter-spacing:10px;color:#2F3A2E;font-weight:600}
-  .en{position:absolute;left:78px;top:158px;font-family:"Times New Roman",serif;font-size:26px;
-      letter-spacing:8px;color:#6E8A69}
-  .rule{position:absolute;left:78px;top:204px;width:92px;height:2px;background:#8FA98A}
-  .tag{position:absolute;left:74px;top:224px;font-size:25px;color:#485545;letter-spacing:3px}
-  .site{position:absolute;right:78px;top:120px;text-align:right;font-family:"Times New Roman",serif;
-        font-size:21px;letter-spacing:3px;color:#8FA98A}
-  .site span{display:block;font-size:15px;letter-spacing:2px;color:#A9BBA4;margin-top:6px}
-  svg{display:block}
+  body{width:1400px;height:420px;overflow:hidden;position:relative;
+       font-family:"Songti SC","STSong",serif;
+       background:linear-gradient(118deg,#FEF8F1 0%,#FCEBE7 34%,#F7F0E6 62%,#E9F1E4 100%)}
+  .blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.72}
+  .b1{width:320px;height:320px;left:-100px;top:-90px;background:#FFDCE3}
+  .b2{width:240px;height:240px;left:300px;bottom:-130px;background:#E4F0DA}
+  .b3{width:190px;height:190px;right:230px;top:-80px;background:#FDF0BF}
+  .txt{position:absolute;left:72px;top:60px;width:690px}
+  h1{margin:0;font-size:86px;letter-spacing:11px;color:#2E3A2C;font-weight:600;line-height:1.05}
+  .en{font-family:"Times New Roman",serif;font-size:23px;letter-spacing:9px;color:#7E9678;margin-top:12px}
+  .rule{width:104px;height:2px;background:#C6B79A;margin:22px 0 18px}
+  .tag{font-size:23px;color:#4B5748;letter-spacing:3px}
+  .pills{margin-top:20px;display:flex;gap:10px}
+  .pill{font-size:15px;color:#5C5A4E;background:rgba(255,255,255,.78);
+        border:1px solid rgba(180,170,150,.32);border-radius:999px;padding:6px 13px;
+        font-family:-apple-system,"PingFang SC",sans-serif}
+  .site{margin-top:22px;font-family:"Times New Roman",serif;font-size:18px;letter-spacing:3px;color:#8B9E85}
+  .site i{display:inline-block;width:26px;height:1px;background:#C6B79A;vertical-align:5px;margin-right:12px}
+  .card{position:absolute;right:54px;top:54px;width:556px;height:313px;border-radius:20px;
+        overflow:hidden;background:#fff;box-shadow:0 18px 38px rgba(150,120,110,.20);
+        border:6px solid #fff;transform:rotate(-1.6deg)}
+  .card img{width:100%;height:100%;display:block;object-fit:cover}
+  .daisy{position:absolute;left:596px;top:64px}
 </style></head><body>
-  <svg id="waves" style="position:absolute;left:0;bottom:0" width="1280" height="74" viewBox="0 0 1280 74" preserveAspectRatio="none"></svg>
-  <svg id="daisy" style="position:absolute;right:104px;top:52px" width="72" height="72" viewBox="0 0 86 86">
-    <g fill="#FFFFFF" stroke="#D9E4D5" stroke-width="1">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+
+  <div class="txt">
+    <h1>田锦涵</h1>
+    <div class="en">JINHAN TIAN</div>
+    <div class="rule"></div>
+    <div class="tag">数学建模 · 计算机 · 艺术</div>
+    <div class="pills"><span class="pill">3D 互动叙事</span><span class="pill">数学建模</span><span class="pill">原创音乐</span><span class="pill">声音实验</span></div>
+    <div class="site"><i></i>tianjinhan.com　·　上海 · 上音实验附中 2025 级</div>
+  </div>
+
+  <svg class="daisy" width="58" height="58" viewBox="0 0 86 86">
+    <g fill="#FFFFFF" stroke="#EBD9C9" stroke-width="1.2">
       <ellipse cx="43" cy="20" rx="11" ry="19"/><ellipse cx="43" cy="66" rx="11" ry="19"/>
       <ellipse cx="20" cy="43" rx="19" ry="11"/><ellipse cx="66" cy="43" rx="19" ry="11"/>
-    </g><circle cx="43" cy="43" r="10" fill="#EBD98A"/>
+    </g><circle cx="43" cy="43" r="10" fill="#F2D98C"/>
   </svg>
-  <svg id="snow" style="position:absolute;left:0;top:0" width="1280" height="340"></svg>
-  <h1>田锦涵</h1>
-  <div class="en">JINHAN TIAN</div>
-  <div class="rule"></div>
-  <div class="tag">数学建模 · 计算机 · 艺术</div>
-  <div class="site">tianjinhan.com<span>上海 · 上音实验附中 2025 级</span></div>
-<script>
-  const F = +(new URLSearchParams(location.search).get('f') || 0);
-  const T = F / 24 * Math.PI * 2;
-  // 波浪：两条正弦叠加，缓慢平移
-  function wavePath(amp, base, phase, color){
-    let d = `M0,${base}`;
-    for (let x = 0; x <= 1280; x += 40){
-      const y = base + Math.sin(x/230 + phase) * amp + Math.sin(x/95 + phase*1.7) * (amp*0.28);
-      d += ` L${x},${y.toFixed(1)}`;
-    }
-    return `<path d="${d} L1280,74 L0,74 Z" fill="${color}"/>`;
-  }
-  document.getElementById('waves').innerHTML =
-    wavePath(9, 46, T, '#DEE8DA') + wavePath(6, 60, T*1.3+1.2, '#C9D9C3');
 
-  // 雏菊：轻微旋转 + 上下浮动
-  const daisy = document.getElementById('daisy');
-  daisy.style.transform = `rotate(${(Math.sin(T)*6).toFixed(2)}deg) translateY(${(Math.sin(T*2)*3).toFixed(1)}px)`;
-
-  // 雪点：缓慢下落
-  const dots = [[180,60,2.2],[420,20,1.6],[700,90,2.6],[980,40,1.8],[1120,150,2.2],[300,180,1.5],[820,200,2]];
-  let snow = '';
-  dots.forEach(([x,y,r],i) => {
-    const yy = (y + F*7 + i*13) % 340;
-    const op = 0.35 + 0.35*Math.sin(T + i);
-    snow += `<circle cx="${x}" cy="${yy}" r="${r}" fill="#FFFFFF" opacity="${op.toFixed(2)}"/>`;
-  });
-  document.getElementById('snow').innerHTML = snow;
-</script>
+  <div class="card"><img src="IMG"></div>
 </body></html>
