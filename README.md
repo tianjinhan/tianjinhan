@@ -74,19 +74,12 @@ All 27 live in the works index, filterable by discipline.
   <img src="https://skillicons.dev/icons?i=git,github,vscode,blender,figma,latex,markdown" alt="Git, GitHub, VS Code, Blender, Figma, LaTeX, Markdown">
 </p>
 
-<p>前端：手写 HTML/CSS/JS；Figma 定版式；Three.js + Blender 做 3D 呈现。<br>
-数据与图形：Python，NumPy 计算、Matplotlib/Pillow 出图、OpenCV 处理视频；Jupyter 验证后固化为可重复脚本。<br>
-工程：Git 管理版本，GitHub Actions 跑检查，ESLint/Prettier 统一格式，pytest 覆盖易错函数，Chrome DevTools 逐请求排查。<br>
-部署：自有服务器，rsync 推送、nginx 提供服务；ffmpeg 压缩图片与动图，fonttools 按页裁剪字体，脚本生成 sitemap，一条命令完成自检。<br>
-协作：Notion 记需求、Linear 管队列、FigJam 理流程、Sketch/Illustrator 补细节。<br>
-在学：C++、数据结构、Node/PostgreSQL 后端；先保证可运行，再补原理说明。</p>
-
-<p>Front end: hand-written HTML/CSS/JS; layout settled in Figma; Three.js + Blender for the 3D.<br>
-Data and graphics: Python — NumPy for computation, Matplotlib/Pillow for images, OpenCV for video; validated in Jupyter, then frozen into repeatable scripts.<br>
-Engineering: Git for versions, GitHub Actions for checks, ESLint/Prettier for formatting, pytest over the error-prone functions, Chrome DevTools to trace requests one by one.<br>
-Deploy: my own server — rsync pushes, nginx serves; ffmpeg compresses images and GIFs, fonttools trims fonts page by page, a script generates the sitemap, one command runs the self-check.<br>
-Collaboration: Notion for requirements, Linear for the queue, FigJam for flows, Sketch/Illustrator for detail.<br>
-Learning: C++, data structures, a Node/PostgreSQL backend; make it run first, then explain the why.</p>
+- **前端 Front end**　HTML/CSS/JS · Three.js · Blender · Figma
+- **数据 Data**　Python · NumPy · Matplotlib · Pillow · OpenCV · Jupyter
+- **工程 Engineering**　Git · GitHub Actions · ESLint · Prettier · pytest · DevTools
+- **部署 Deploy**　nginx · rsync · ffmpeg · fonttools · sitemap
+- **协作 Collaboration**　Notion · Linear · FigJam · Sketch · Illustrator
+- **在学 Learning**　C++ · 数据结构 · Node · PostgreSQL
 
 <p><img src="assets/head/writing.png" height="33" alt="也写东西 Also writing"></p>
 
