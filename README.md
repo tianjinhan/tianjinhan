@@ -12,13 +12,13 @@
 
 <p><img src="assets/head/hello.png" height="38" alt="你好，我是田锦涵 Hi, I'm Jinhan"></p>
 
-### 上音实验附中 2025 级高中生，在上海。日常做三件事：**把数学讲成能看懂的东西，把音乐写成能听的东西，把想法做成能点开的网页。**
+上音实验附中 2025 级高中生，在上海。日常做三件事：把数学讲成能看懂的东西，把音乐写成能听的东西，把想法做成能点开的网页。
 
-### *A high-school student in Shanghai, class of 2028. I turn maths into something you can see, music into something you can hear, and ideas into pages you can open.*
+A high-school student in Shanghai, class of 2028. I turn maths into something you can see, music into something you can hear, and ideas into pages you can open.
 
-### 我大概相信一件事，抽象的概念不该只活在公式和术语里。所以作品大多是互动页面，**打开就能玩，玩完就懂。**
+我大概相信一件事，抽象的概念不该只活在公式和术语里。所以作品大多是互动页面，打开就能玩，玩完就懂。
 
-### *I believe abstract ideas shouldn't live only in formulas and jargon. Most of what I make is interactive: open it, play with it, and it clicks.*
+I believe abstract ideas shouldn't live only in formulas and jargon. Most of what I make is interactive: open it, play with it, and it clicks.
 
 个人站 Personal site → **[tianjinhan.com](https://tianjinhan.com)**
 
@@ -62,7 +62,7 @@
 
 27 部作品全集在[作品页](https://tianjinhan.com/works)，从数学、音乐到设计、游戏，按门类筛选。
 
-*All 27 live in the works index, filterable by discipline.*
+All 27 live in the works index, filterable by discipline.
 
 <p><img src="assets/head/stack.png" height="33" alt="真正在用的 Stack"></p>
 
@@ -76,7 +76,7 @@
 
 网页是手写 HTML/CSS/JS，3D 用 Three.js 搭，数据与图形用 Python，交互按需上 Node 与 Tailwind；画面在 Figma 和 Blender 里做，排版靠 CSS 与 LaTeX，音乐在 GarageBand 与 Web Audio 里生成。
 
-*Hand-written HTML/CSS/JS with Three.js for 3D, Python for data and graphics, Node and Tailwind when a page needs them. Figma and Blender for visuals, CSS and LaTeX for typography, GarageBand and Web Audio for sound.*
+Hand-written HTML/CSS/JS with Three.js for 3D, Python for data and graphics, Node and Tailwind when a page needs them. Figma and Blender for visuals, CSS and LaTeX for typography, GarageBand and Web Audio for sound.
 
 <p><img src="assets/head/writing.png" height="33" alt="也写东西 Also writing"></p>
 
@@ -92,4 +92,4 @@
   <img src="https://komarev.com/ghpvc/?username=tianjinhan&label=%E8%AE%BF%E9%97%AE&color=8FA98A&style=flat-square" alt="visits">
 </p>
 
-<p align="center"><i>把抽象的东西讲清楚，是我目前最想练好的手艺。<br>Making the abstract legible is the craft I most want to master.</i></p>
+<p align="center">把抽象的东西讲清楚，是我目前最想练好的手艺。<br>Making the abstract legible is the craft I most want to master.</p>
