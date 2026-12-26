@@ -74,7 +74,7 @@ All 27 live in the works index, filterable by discipline.
   <img src="https://skillicons.dev/icons?i=git,github,vscode,blender,figma,latex,markdown" alt="Git, GitHub, VS Code, Blender, Figma, LaTeX, Markdown">
 </p>
 
-|  | 方向 Area | 工具 Toolset |
+| № | 方向 Area | 工具 Toolset |
 |:--:|:--|:--|
 | 01 | 前端 Front end | `HTML/CSS/JS` `Three.js` `Blender` `Figma` |
 | 02 | 数据 Data | `Python` `NumPy` `Matplotlib` `Pillow` `OpenCV` `Jupyter` |
