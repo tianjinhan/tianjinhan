@@ -92,4 +92,4 @@ Hand-written HTML/CSS/JS with Three.js for 3D, Python for data and graphics, Nod
   <img src="https://komarev.com/ghpvc/?username=tianjinhan&label=%E8%AE%BF%E9%97%AE&color=8FA98A&style=flat-square" alt="visits">
 </p>
 
-<p align="center">把抽象的东西讲清楚，是我目前最想练好的手艺。<br>Making the abstract legible is the craft I most want to master.</p>
+<p align="center">把数学融入艺术，把生活写成记录。<br>Turn maths into art, and life into record.</p>
