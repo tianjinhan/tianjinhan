@@ -95,7 +95,7 @@ All 27 live in the works index, filterable by discipline.
 
 ---
 
-<p align="center">把数学融入艺术，把生活写成记录。<br>Turn maths into art, and life into record.</p>
+<p align="center"><img src="assets/head/foot.png" width="633" alt="把数学融入艺术，把生活写成记录。 Turn maths into art, and life into record."></p>
 
 <p align="center">
   <img height="26" src="https://komarev.com/ghpvc/?username=tianjinhan&label=VISITS&color=8FA98A&style=for-the-badge" alt="visits">
