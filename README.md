@@ -24,9 +24,9 @@
 
 ### 🔭 最近在做什么　Now
 
-- **音数之境 MusicMath Realm**　把一次唱歌拆成能自己读懂的可解释图，里面跑 FFT、二面体群和效价—唤醒度模型<br><sub>Turning one sung line into an interpretable map of pitch and emotion.</sub>
-- **弈境 Go Realm**　能真正落子的网页围棋，本地与异地都能下<br><sub>A Go board you can actually play on, solo or online.</sub>
-- **Before the Snow**　原创器乐作品，GarageBand 编曲，总谱按 A4 交响乐谱惯例排<br><sub>An original instrumental, arranged in GarageBand, engraved to orchestral conventions.</sub>
+- **音数之境 MusicMath Realm**　把一次唱歌拆成能自己读懂的可解释图，里面跑 FFT、二面体群和效价—唤醒度模型　｜　*Turning one sung line into an interpretable map of pitch and emotion.*
+- **弈境 Go Realm**　能真正落子的网页围棋，本地与异地都能下　｜　*A Go board you can actually play on, solo or online.*
+- **Before the Snow**　原创器乐作品，GarageBand 编曲，总谱按 A4 交响乐谱惯例排　｜　*An original instrumental, arranged in GarageBand, engraved to orchestral conventions.*
 
 ### 🖼 作品墙　Works
 
