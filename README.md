@@ -12,9 +12,9 @@
 
 <p><img src="assets/head/hello.png" height="38" alt="你好，我是田锦涵 Hi, I'm Jinhan Tian"></p>
 
-上音实验附中 2025 级高中生，在上海。日常做三件事：把数学讲成能看懂的东西，把音乐写成能听的东西，把想法做成能点开的网页。
+上音实验附中 2025 级高中生，学表演与音乐剧，也学数学、写代码。日常做三件事：把数学讲成能看懂的东西，把音乐写成能听的东西，把想法做成能点开的网页。
 
-A high-school student in Shanghai, class of 2028. I turn maths into something you can see, music into something you can hear, and ideas into pages you can open.
+A high-school student in Shanghai, class of 2028. I study acting and musical theatre, and maths and code as well. I turn maths into something you can see, music into something you can hear, and ideas into pages you can open.
 
 我大概相信一件事，抽象的概念不该只活在公式和术语里。所以作品大多是互动页面，打开就能玩，玩完就懂。
 
