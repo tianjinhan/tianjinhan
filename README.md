@@ -10,7 +10,7 @@
   <a href="mailto:hi@tianjinhan.com"><img src="https://img.shields.io/badge/Email-hi%40tianjinhan.com-6E8A69?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p><img src="assets/head/hello.png" height="34" alt="你好，我是田锦涵 Hi, I'm Jinhan"></p>
+<p><img src="assets/head/hello.png" height="38" alt="你好，我是田锦涵 Hi, I'm Jinhan"></p>
 
 上音实验附中 2025 级高中生，在上海。日常做三件事：**把数学讲成能看懂的东西，把音乐写成能听的东西，把想法做成能点开的网页。**
 
@@ -22,15 +22,15 @@
 
 个人站 Personal site → **[tianjinhan.com](https://tianjinhan.com)**
 
-<p><img src="assets/head/now.png" height="30" alt="最近在做什么 Now"></p>
+<p><img src="assets/head/now.png" height="33" alt="最近在做什么 Now"></p>
 
 - **音数之境**　*MusicMath Realm*　把一次唱歌拆成能自己读懂的可解释图，里面跑 FFT、二面体群和效价—唤醒度模型　｜　*Turning one sung line into an interpretable map of pitch and emotion.*
 - **弈境**　*Go Realm*　能真正落子的网页围棋，完整提子、气、打劫规则与三档启发式 AI　｜　*A Go board you can actually play on, solo or online.*
 - **Before the Snow**　原创器乐作品，GarageBand 编曲，总谱按 A4 交响乐谱惯例排　｜　*An original instrumental, engraved to orchestral conventions.*
 
-<p><img src="assets/head/works.png" height="30" alt="代表作品 Selected works"></p>
+<p><img src="assets/head/works.png" height="33" alt="代表作品 Selected works"></p>
 
-<p><img src="assets/head/g-math.png" height="24" alt="数学与算法 Math & Algorithms"></p>
+<p><img src="assets/head/g-math.png" height="28" alt="数学与算法 Math & Algorithms"></p>
 
 - **[音数之境](https://tianjinhan.com/musicmath/)**　*MusicMath Realm*　傅里叶变换听见音色，伯恩赛德引理数清旋律，再映射到效价—唤醒度平面
 - **[华夏数韵 · 数学星河](https://tianjinhan.com/huaxia/)**　输入名字得到藏头诗，点开祖冲之、刘徽、秦九韶走进割圆术与大衍求一术
@@ -39,7 +39,7 @@
 - **[指尖 · 点出来的舆图](https://tianjinhan.com/fingertip/)**　输入地名，391 座地级市一块块染成朱色
 - **[猜铁上海](https://tianjinhan.com/metro/)**　*Metro Guess*　每天一个地铁站，六次机会，六条线索
 
-<p><img src="assets/head/g-3d.png" height="24" alt="3D 与互动叙事 3D & Narrative"></p>
+<p><img src="assets/head/g-3d.png" height="28" alt="3D 与互动叙事 3D & Narrative"></p>
 
 - **[在上海的一天](https://tianjinhan.com/popupbook/)**　*A Day in Shanghai*　十四幕水彩纸雕立体书，翻页时纸会压平、卷曲、层层弹起
 - **[小王子 · 星辰之旅](https://tianjinhan.com/littleprince/)**　*The Little Prince*　走进 B-612，替玫瑰找水，清扫火山
@@ -47,7 +47,7 @@
 - **[爱丽丝 · 梦游仙境](https://tianjinhan.com/aliceinwonderland/)**　*Alice in Wonderland*　跟着怀表白兔跳进兔子洞，亲手触发十二段奇遇
 - **[湖畔的玻璃花房](https://tianjinhan.com/glasshouse/)**　能走进去的 3D 水彩花园，26 种花草可亲手种下
 
-<p><img src="assets/head/g-sound.png" height="24" alt="声音与音乐 Sound & Music"></p>
+<p><img src="assets/head/g-sound.png" height="28" alt="声音与音乐 Sound & Music"></p>
 
 - **[Before the Snow](https://tianjinhan.com/music)**　*雪落之前*　4′17″ 纯音乐，写一场从未来到的雪
 - **[听砂](https://tianjinhan.com/cymatics/)**　*Cymatics*　一块金属板、一点细砂、一个音，砂粒自己排成对称花纹
@@ -55,7 +55,7 @@
 - **[声窟](https://tianjinhan.com/shengku/)**　*The Vault*　把录音交出去，它变成一座得提着灯走的石窟
 - **[反相](https://tianjinhan.com/antiphase/)**　*ANTIPHASE*　晚班四小时切成十六格，靠墙喘口气也算一格
 
-<p><img src="assets/head/g-ai.png" height="24" alt="AI 与科普 AI & Science"></p>
+<p><img src="assets/head/g-ai.png" height="28" alt="AI 与科普 AI & Science"></p>
 
 - **[数字年轮 · 计算与网络简史](https://tianjinhan.com/digitrail/)**　五十五个节点，从帕斯卡的齿轮加法器到口袋里的这块玻璃
 - **[辩台 · 每日一题](https://tianjinhan.com/debate/)**　和一个会出招的对手辩三轮，交卷后给一份判词
@@ -64,7 +64,7 @@
 
 <sub>*All 27 live in the works index, filterable by discipline.*</sub>
 
-<p><img src="assets/head/stack.png" height="30" alt="真正在用的 Stack"></p>
+<p><img src="assets/head/stack.png" height="33" alt="真正在用的 Stack"></p>
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,html,css,threejs,tailwind,nodejs" alt="Python, JavaScript, HTML, CSS, Three.js, Tailwind, Node.js">
@@ -78,13 +78,13 @@
 
 <sub>*Hand-written HTML/CSS/JS with Three.js for 3D, Python for data and graphics, Node and Tailwind when a page needs them. Figma and Blender for visuals, CSS and LaTeX for typography, GarageBand and Web Audio for sound.*</sub>
 
-<p><img src="assets/head/writing.png" height="30" alt="也写东西 Also writing"></p>
+<p><img src="assets/head/writing.png" height="33" alt="也写东西 Also writing"></p>
 
 - **小说、随笔与知乎回答**　*Fiction, essays, Zhihu answers*　→　[写作](https://tianjinhan.com/writing)
 - **短句与札记**　*Notes and fragments*　→　[随想](https://tianjinhan.com/thoughts)
 - **校园活动与志愿现场**　*Campus, volunteering, the everyday*　→　[生活](https://tianjinhan.com/life)
 
-<p><img src="assets/head/contact.png" height="30" alt="找到我 Contact"></p>
+<p><img src="assets/head/contact.png" height="33" alt="找到我 Contact"></p>
 
 网站留言板　[tianjinhan.com/message](https://tianjinhan.com/message)　｜　邮箱　[hi@tianjinhan.com](mailto:hi@tianjinhan.com)
 
