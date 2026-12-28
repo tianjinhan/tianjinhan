@@ -1,3 +1,5 @@
+<!-- 本仓库只放成品图片与这份 README：横幅、标题艺术字的设计源文件（hero.html 与所用字体）不在仓库内，避免公开可下载；改版时用本地 _src/ 目录渲染后再导出 PNG/GIF 覆盖 assets/。 -->
+
 <p align="center">
   <img src="assets/hero.gif" width="100%" alt="田锦涵 Jinhan Tian · 数学 · 计算机 · 艺术">
 </p>
