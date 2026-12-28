@@ -24,7 +24,7 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 
 个人站 Personal site → **[tianjinhan.com](https://tianjinhan.com)**
 
-<p align="center"><img src="assets/neofetch.png" width="800" alt="neofetch 风格名片：tianjinhan@shanghai，OS 上音实验附中 2025 级，Shell 民族声乐与钢琴，Kernel 数学 × 计算机 × 艺术"></p>
+<p align="center"><img src="assets/neofetch.png" width="800" alt="neofetch-style card: tianjinhan@shanghai — OS Anshi Experimental · SHCM Affiliated, Shell bel canto · piano · musical theatre, Focus maths × computing × art"></p>
 
 <p><img src="assets/head/now.png" height="33" alt="最近在做什么 Now"></p>
 
