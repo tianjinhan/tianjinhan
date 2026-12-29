@@ -28,6 +28,14 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 
 <p><img src="assets/head/stack.png" height="33" alt="真正在用的 Stack"></p>
 
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,threejs,tailwind,nodejs" alt="Python, JavaScript, HTML, CSS, Three.js, Tailwind, Node.js">
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,blender,figma,latex,markdown" alt="Git, GitHub, VS Code, Blender, Figma, LaTeX, Markdown">
+</p>
+
 | Category | Stack |
 |:--|:--|
 | **前端 Front end** | `HTML/CSS/JS` `Three.js` `Tailwind` `Blender` `Figma` |
@@ -70,14 +78,6 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 27 部作品全集在[作品页](https://tianjinhan.com/works)，从数学、音乐到设计、游戏，按门类筛选。
 
 All 27 live in the works index, filterable by discipline.
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,threejs,tailwind,nodejs" alt="Python, JavaScript, HTML, CSS, Three.js, Tailwind, Node.js">
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,blender,figma,latex,markdown" alt="Git, GitHub, VS Code, Blender, Figma, LaTeX, Markdown">
-</p>
 
 <p><img src="assets/head/now.png" height="33" alt="最近在做什么 Now"></p>
 
