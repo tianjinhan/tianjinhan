@@ -78,14 +78,12 @@ All 27 live in the works index, filterable by discipline.
   <img src="https://skillicons.dev/icons?i=git,github,vscode,blender,figma,latex,markdown" alt="Git, GitHub, VS Code, Blender, Figma, LaTeX, Markdown">
 </p>
 
-| № | 方向 Area | 工具 Toolset |
-|:--:|:--|:--|
-| 01 | 前端 Front end | `HTML/CSS/JS` `Three.js` `Blender` `Figma` |
-| 02 | 数据 Data | `Python` `NumPy` `Matplotlib` `Pillow` `OpenCV` `Jupyter` |
-| 03 | 工程 Engineering | `Git` `GitHub Actions` `ESLint` `Prettier` `pytest` `DevTools` |
-| 04 | 部署 Deploy | `nginx` `rsync` `ffmpeg` `fonttools` `sitemap` |
-| 05 | 协作 Collaboration | `Notion` `Linear` `FigJam` `Sketch` `Illustrator` |
-| 06 | 在学 Learning | `C++` `数据结构` `Node` `PostgreSQL` |
+| Category | Stack |
+|:--|:--|
+| **前端 Front end** | `HTML/CSS/JS` `Three.js` `Tailwind` `Blender` `Figma` |
+| **数据 Data** | `Python` `NumPy` `Matplotlib` `Pillow` `OpenCV` `Jupyter` |
+| **工程 Engineering** | `Git` `GitHub Actions` `ESLint` `Prettier` `pytest` `nginx` `rsync` `ffmpeg` |
+| **在学 Learning** | `C++` `Node` `PostgreSQL` `Data Structures` |
 
 <p><img src="assets/head/writing.png" height="33" alt="也写东西 Also writing"></p>
 
