@@ -12,7 +12,7 @@
   <a href="mailto:hi@tianjinhan.com"><img src="https://img.shields.io/badge/Email-hi%40tianjinhan.com-6E8A69?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p><img src="assets/head/hello.png?v=5" height="36" alt="About Me"></p>
+<p><img src="assets/head/hello.png?v=6" height="36" alt="About Me"></p>
 
 上音实验附中 2025 级高中生，学表演与音乐剧，也学数学、写代码。日常做三件事：把数学讲成能看懂的东西，把音乐写成能听的东西，把想法做成能点开的网页。
 
@@ -24,7 +24,7 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 
 个人站 Personal site → **[tianjinhan.com](https://tianjinhan.com)**
 
-<p><img src="assets/head/stack.png?v=5" height="36" alt="Tools I Actually Use"></p>
+<p><img src="assets/head/stack.png?v=6" height="36" alt="My Everyday Stack"></p>
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,html,css,threejs,tailwind,nodejs" alt="Python, JavaScript, HTML, CSS, Three.js, Tailwind, Node.js">
@@ -41,9 +41,9 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 | **工程 Engineering** | `Git` `GitHub Actions` `ESLint` `Prettier` `pytest` `nginx` `rsync` `ffmpeg` |
 | **在学 Learning** | `C++` `Node` `PostgreSQL` `Data Structures` |
 
-<p><img src="assets/head/works.png?v=5" height="36" alt="Selected Works"></p>
+<p><img src="assets/head/works.png?v=6" height="36" alt="Selected Works"></p>
 
-<p><img src="assets/head/g-math.png?v=5" height="30" alt="Math & Algorithms"></p>
+<p><img src="assets/head/g-math.png?v=6" height="30" alt="Math and Algorithms"></p>
 
 - **[音数之境](https://tianjinhan.com/musicmath/)**　*MusicMath Realm*　傅里叶变换听见音色，伯恩赛德引理数清旋律，再映射到效价—唤醒度平面　｜　*Fourier turns timbre into numbers, Burnside's lemma counts the melodies, and both land on a valence–arousal plane.*
 - **[华夏数韵 · 数学星河](https://tianjinhan.com/huaxia/)**　输入名字得到藏头诗，点开祖冲之、刘徽、秦九韶走进割圆术与大衍求一术　｜　*Type a name and get an acrostic, then follow Zu Chongzhi, Liu Hui and Qin Jiushao through circle-cutting and the Great Extension method.*
@@ -52,7 +52,7 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 - **[指尖 · 点出来的舆图](https://tianjinhan.com/fingertip/)**　输入地名，391 座地级市一块块染成朱色　｜　*Type a place name and 391 prefecture-level cities are dyed vermilion, one by one.*
 - **[猜铁上海](https://tianjinhan.com/metro/)**　*Metro Guess*　每天一个地铁站，六次机会，六条线索　｜　*One station a day, six guesses, six clues.*
 
-<p><img src="assets/head/g-3d.png?v=5" height="30" alt="3D & Interactive Narrative"></p>
+<p><img src="assets/head/g-3d.png?v=6" height="30" alt="Spatial and Interactive Storytelling"></p>
 
 - **[在上海的一天](https://tianjinhan.com/popupbook/)**　*A Day in Shanghai*　十四幕水彩纸雕立体书，翻页时纸会压平、卷曲、层层弹起　｜　*Fourteen watercolour pop-up scenes; turn a page and the paper flattens, curls, then springs back layer by layer.*
 - **[小王子 · 星辰之旅](https://tianjinhan.com/littleprince/)**　*The Little Prince: Among the Stars*　走进 B-612，替玫瑰找水，清扫火山　｜　*Land on B-612, fetch water for the rose, clear the volcanoes.*
@@ -60,7 +60,7 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 - **[爱丽丝 · 梦游仙境](https://tianjinhan.com/aliceinwonderland/)**　*Alice's Adventures in Wonderland*　跟着怀表白兔跳进兔子洞，亲手触发十二段奇遇　｜　*Follow the white rabbit down the hole and set off all twelve encounters with your own hands.*
 - **[湖畔的玻璃花房](https://tianjinhan.com/glasshouse/)**　*Under Glass*　能走进去的 3D 水彩花园，26 种花草可亲手种下　｜　*A walk-in 3D watercolour garden where you plant all 26 species yourself.*
 
-<p><img src="assets/head/g-sound.png?v=5" height="30" alt="Sound & Music"></p>
+<p><img src="assets/head/g-sound.png?v=6" height="30" alt="Sound and Music"></p>
 
 - **[Before the Snow](https://tianjinhan.com/music)**　*雪落之前*　4′17″ 纯音乐，写一场从未来到的雪　｜　*A 4′17″ instrumental about a snow that never comes.*
 - **[听砂](https://tianjinhan.com/cymatics/)**　*Cymatics*　一块金属板、一点细砂、一个音，砂粒自己排成对称花纹　｜　*A metal plate, a pinch of fine sand, one tone: the grains arrange themselves into symmetry.*
@@ -68,7 +68,7 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 - **[声窟](https://tianjinhan.com/shengku/)**　*The Vault*　把录音交出去，它变成一座得提着灯走的石窟　｜　*Hand over a recording and it becomes a cave you have to walk through with a lamp.*
 - **[反相](https://tianjinhan.com/antiphase/)**　*ANTIPHASE*　晚班四小时切成十六格，靠墙喘口气也算一格　｜　*A four-hour night shift cut into sixteen slots; catching your breath against the wall counts as one.*
 
-<p><img src="assets/head/g-ai.png?v=5" height="30" alt="Code, Machines & Science"></p>
+<p><img src="assets/head/g-ai.png?v=6" height="30" alt="Code, Machines and Science"></p>
 
 - **[数字年轮 · 计算与网络简史](https://tianjinhan.com/digitrail/)**　五十五个节点，从帕斯卡的齿轮加法器到口袋里的这块玻璃　｜　*Fifty-five nodes, from Pascal's gear-driven adder to the glass in your pocket.*
 - **[辩台 · 每日一题](https://tianjinhan.com/debate/)**　和一个会出招的对手辩三轮，交卷后给一份判词　｜　*Three rounds against an opponent that hits back, then a written verdict.*
@@ -77,25 +77,25 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 
 All 27 live in the works index, filterable by discipline.
 
-<p><img src="assets/head/now.png?v=5" height="36" alt="What I’m Doing Now"></p>
+<p><img src="assets/head/now.png?v=6" height="36" alt="What I’m Doing Now"></p>
 
 - **音数之境**　*MusicMath Realm*　把一次唱歌拆成能自己读懂的可解释图，里面跑 FFT、二面体群和效价—唤醒度模型　｜　*Turning one sung line into an interpretable map of pitch and emotion.*
 - **弈境**　*Go Realm*　能真正落子的网页围棋，完整提子、气、打劫规则与三档启发式 AI　｜　*A Go board you can actually play on, solo or online.*
 - **Before the Snow**　原创器乐作品，GarageBand 编曲，总谱按 A4 交响乐谱惯例排　｜　*An original instrumental, engraved to orchestral conventions.*
 
-<p><img src="assets/head/writing.png?v=5" height="36" alt="Writing & Notes"></p>
+<p><img src="assets/head/writing.png?v=6" height="36" alt="Writing and Notes"></p>
 
 - **小说、随笔与知乎回答**　*Fiction, essays, Zhihu answers*　→　[写作](https://tianjinhan.com/writing)
 - **短句与札记**　*Notes and fragments*　→　[随想](https://tianjinhan.com/thoughts)
 - **校园活动与志愿现场**　*Campus, volunteering, the everyday*　→　[生活](https://tianjinhan.com/life)
 
-<p><img src="assets/head/contact.png?v=5" height="36" alt="Get in Touch"></p>
+<p><img src="assets/head/contact.png?v=6" height="36" alt="Get in Touch"></p>
 
 网站留言板　[tianjinhan.com/message](https://tianjinhan.com/message)　｜　邮箱　[hi@tianjinhan.com](mailto:hi@tianjinhan.com)
 
 ---
 
-<p align="center"><img src="assets/head/foot.png?v=5" height="58" alt="Turning maths into art, and life into record."></p>
+<p align="center"><img src="assets/head/foot.png?v=6" height="58" alt="Turning maths into art, and life into record."></p>
 
 <p align="center">
   <img height="26" src="https://komarev.com/ghpvc/?username=tianjinhan&label=VISITS&color=8FA98A&style=for-the-badge" alt="visits">
