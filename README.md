@@ -14,6 +14,8 @@
 
 <p><img src="assets/head/hello.png" height="38" alt="你好，我是田锦涵 Hi, I'm Jinhan Tian"></p>
 
+<p align="center"><img src="assets/neofetch.png" width="800" alt="neofetch-style card: tianjinhan@shanghai — OS Anshi Experimental · SHCM Affiliated, Shell bel canto · piano · musical theatre, Focus maths × computing × art"></p>
+
 上音实验附中 2025 级高中生，学表演与音乐剧，也学数学、写代码。日常做三件事：把数学讲成能看懂的东西，把音乐写成能听的东西，把想法做成能点开的网页。
 
 A high-school student in Shanghai, class of 2028. I study acting and musical theatre, and maths and code as well. I turn maths into something you can see, music into something you can hear, and ideas into pages you can open.
@@ -24,13 +26,14 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 
 个人站 Personal site → **[tianjinhan.com](https://tianjinhan.com)**
 
-<p align="center"><img src="assets/neofetch.png" width="800" alt="neofetch-style card: tianjinhan@shanghai — OS Anshi Experimental · SHCM Affiliated, Shell bel canto · piano · musical theatre, Focus maths × computing × art"></p>
+<p><img src="assets/head/stack.png" height="33" alt="真正在用的 Stack"></p>
 
-<p><img src="assets/head/now.png" height="33" alt="最近在做什么 Now"></p>
-
-- **音数之境**　*MusicMath Realm*　把一次唱歌拆成能自己读懂的可解释图，里面跑 FFT、二面体群和效价—唤醒度模型　｜　*Turning one sung line into an interpretable map of pitch and emotion.*
-- **弈境**　*Go Realm*　能真正落子的网页围棋，完整提子、气、打劫规则与三档启发式 AI　｜　*A Go board you can actually play on, solo or online.*
-- **Before the Snow**　原创器乐作品，GarageBand 编曲，总谱按 A4 交响乐谱惯例排　｜　*An original instrumental, engraved to orchestral conventions.*
+| Category | Stack |
+|:--|:--|
+| **前端 Front end** | `HTML/CSS/JS` `Three.js` `Tailwind` `Blender` `Figma` |
+| **数据 Data** | `Python` `NumPy` `Matplotlib` `Pillow` `OpenCV` `Jupyter` |
+| **工程 Engineering** | `Git` `GitHub Actions` `ESLint` `Prettier` `pytest` `nginx` `rsync` `ffmpeg` |
+| **在学 Learning** | `C++` `Node` `PostgreSQL` `Data Structures` |
 
 <p><img src="assets/head/works.png" height="33" alt="代表作品 Selected works"></p>
 
@@ -68,8 +71,6 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 
 All 27 live in the works index, filterable by discipline.
 
-<p><img src="assets/head/stack.png" height="33" alt="真正在用的 Stack"></p>
-
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,html,css,threejs,tailwind,nodejs" alt="Python, JavaScript, HTML, CSS, Three.js, Tailwind, Node.js">
 </p>
@@ -78,12 +79,11 @@ All 27 live in the works index, filterable by discipline.
   <img src="https://skillicons.dev/icons?i=git,github,vscode,blender,figma,latex,markdown" alt="Git, GitHub, VS Code, Blender, Figma, LaTeX, Markdown">
 </p>
 
-| Category | Stack |
-|:--|:--|
-| **前端 Front end** | `HTML/CSS/JS` `Three.js` `Tailwind` `Blender` `Figma` |
-| **数据 Data** | `Python` `NumPy` `Matplotlib` `Pillow` `OpenCV` `Jupyter` |
-| **工程 Engineering** | `Git` `GitHub Actions` `ESLint` `Prettier` `pytest` `nginx` `rsync` `ffmpeg` |
-| **在学 Learning** | `C++` `Node` `PostgreSQL` `Data Structures` |
+<p><img src="assets/head/now.png" height="33" alt="最近在做什么 Now"></p>
+
+- **音数之境**　*MusicMath Realm*　把一次唱歌拆成能自己读懂的可解释图，里面跑 FFT、二面体群和效价—唤醒度模型　｜　*Turning one sung line into an interpretable map of pitch and emotion.*
+- **弈境**　*Go Realm*　能真正落子的网页围棋，完整提子、气、打劫规则与三档启发式 AI　｜　*A Go board you can actually play on, solo or online.*
+- **Before the Snow**　原创器乐作品，GarageBand 编曲，总谱按 A4 交响乐谱惯例排　｜　*An original instrumental, engraved to orchestral conventions.*
 
 <p><img src="assets/head/writing.png" height="33" alt="也写东西 Also writing"></p>
 
