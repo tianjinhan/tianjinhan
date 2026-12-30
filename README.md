@@ -36,7 +36,7 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 
 | Category | Stack |
 |:--|:--|
-| **数学 Mathematics** | `NumPy` `Matplotlib` `FFT` `Group theory` `Game tree search` |
+| **数学 Math** | `NumPy` `Matplotlib` `FFT` `Group theory` `Game trees` |
 | **声音 Sound** | `Web Audio` `GarageBand` `Audio visualisation` `Cymatics` |
 | **图形 Graphics** | `Three.js` `Blender` `Canvas 2D` `SVG` |
 | **前端 Front end** | `HTML/CSS/JS` `Tailwind` `Figma` |
