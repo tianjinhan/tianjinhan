@@ -27,19 +27,11 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 <p><img src="assets/head/stack.png?v=6" height="36" alt="Technical toolkit"></p>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,go,cpp,nodejs,postgres,opencv,sqlite,bash" alt="Python, Go, C++, Node.js, PostgreSQL, OpenCV, SQLite, Bash">
+  <img src="https://skillicons.dev/icons?i=python,go,cpp,nodejs,bash,postgres,sqlite,opencv,html,css,js,ts,react,tailwind,npm" alt="Python, Go, C++, Node.js, Bash, PostgreSQL, SQLite, OpenCV, HTML, CSS, JavaScript, TypeScript, React, Tailwind, npm">
 </p>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,threejs,blender" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind, Three.js, Blender">
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,kubernetes,nginx,linux,vscode" alt="Git, GitHub, GitHub Actions, Docker, Kubernetes, nginx, Linux, VS Code">
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=figma,latex,markdown" alt="Figma, LaTeX, Markdown">
+  <img src="https://skillicons.dev/icons?i=threejs,blender,figma,git,github,githubactions,docker,kubernetes,nginx,linux,vscode,vitest,latex,markdown" alt="Three.js, Blender, Figma, Git, GitHub, GitHub Actions, Docker, Kubernetes, nginx, Linux, VS Code, Vitest, LaTeX, Markdown">
 </p>
 
 | Category | Stack |
