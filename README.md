@@ -27,11 +27,19 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 <p><img src="assets/head/stack.png?v=6" height="36" alt="Technical toolkit"></p>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,threejs,tailwind,nodejs" alt="Python, Java, JavaScript, TypeScript, HTML, CSS, Three.js, Tailwind, Node.js">
+  <img src="https://skillicons.dev/icons?i=python,go,cpp,nodejs,postgres,opencv,sqlite,bash" alt="Python, Go, C++, Node.js, PostgreSQL, OpenCV, SQLite, Bash">
 </p>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,blender,figma,latex,markdown" alt="Git, GitHub, VS Code, Blender, Figma, LaTeX, Markdown">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,threejs,blender" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind, Three.js, Blender">
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,kubernetes,nginx,linux,vscode" alt="Git, GitHub, GitHub Actions, Docker, Kubernetes, nginx, Linux, VS Code">
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,latex,markdown" alt="Figma, LaTeX, Markdown">
 </p>
 
 | Category | Stack |
