@@ -36,9 +36,12 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 
 | Category | Stack |
 |:--|:--|
-| **前端 Front end** | `HTML/CSS/JS` `Three.js` `Tailwind` `Blender` `Figma` |
-| **数据 Data** | `Python` `NumPy` `Matplotlib` `Pillow` `OpenCV` `Jupyter` |
-| **工程 Engineering** | `Git` `GitHub Actions` `ESLint` `Prettier` `pytest` `nginx` `rsync` `ffmpeg` |
+| **数学 Mathematics** | `NumPy` `Matplotlib` `FFT` `Group theory` `Game tree search` |
+| **声音与音乐 Sound** | `Web Audio` `GarageBand` `Audio visualisation` `Cymatics` |
+| **图形与 3D Graphics** | `Three.js` `Blender` `Canvas 2D` `SVG` |
+| **前端 Front end** | `HTML/CSS/JS` `Tailwind` `Figma` |
+| **数据 Data** | `Python` `Jupyter` `Pillow` `OpenCV` |
+| **工程 Engineering** | `Git` `GitHub Actions` `ESLint` `Prettier` `pytest` `nginx` `ffmpeg` |
 | **在学 Learning** | `C++` `Node` `PostgreSQL` `Data Structures` |
 
 <p><img src="assets/head/works.png?v=6" height="36" alt="Selected Works"></p>
