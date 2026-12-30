@@ -12,7 +12,7 @@
   <a href="mailto:hi@tianjinhan.com"><img src="https://img.shields.io/badge/Email-hi%40tianjinhan.com-6E8A69?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p><img src="assets/head/hello.png?v=6" height="36" alt="About Me"></p>
+<p><img src="assets/head/hello.png?v=6" height="36" alt="About Me：I'm JinhanTian"></p>
 
 上音实验附中 2025 级高中生，学表演与音乐剧，也学数学、写代码。日常做三件事：把数学讲成能看懂的东西，把音乐写成能听的东西，把想法做成能点开的网页。
 
@@ -24,10 +24,10 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 
 个人站 Personal site → **[tianjinhan.com](https://tianjinhan.com)**
 
-<p><img src="assets/head/stack.png?v=6" height="36" alt="My Everyday Stack"></p>
+<p><img src="assets/head/stack.png?v=6" height="36" alt="Technical toolkit"></p>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,threejs,tailwind,nodejs" alt="Python, JavaScript, HTML, CSS, Three.js, Tailwind, Node.js">
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,threejs,tailwind,nodejs" alt="Python, Java, JavaScript, TypeScript, HTML, CSS, Three.js, Tailwind, Node.js">
 </p>
 
 <p>
@@ -79,15 +79,16 @@ All 27 live in the works index, filterable by discipline.
 
 <p><img src="assets/head/now.png?v=6" height="36" alt="What I’m Doing Now"></p>
 
-- **音数之境**　*MusicMath Realm*　把一次唱歌拆成能自己读懂的可解释图，里面跑 FFT、二面体群和效价—唤醒度模型　｜　*Turning one sung line into an interpretable map of pitch and emotion.*
-- **弈境**　*Go Realm*　能真正落子的网页围棋，完整提子、气、打劫规则与三档启发式 AI　｜　*A Go board you can actually play on, solo or online.*
-- **Before the Snow**　原创器乐作品，GarageBand 编曲，总谱按 A4 交响乐谱惯例排　｜　*An original instrumental, engraved to orchestral conventions.*
+- **上海大学数学实践站**　*Maths Practice Station*　导师课题：建模 / 论文撰写 / 系统落地 / 验证；关注数学 × 音乐 × 计算机科学交叉　｜　*Supervised project work in modelling, paper writing, system implementation, and validation; exploring the intersection of maths, music, and CS.*
+- **专业课**　*Conservatory coursework*　声乐 / 舞蹈 / 台词 / 表演 / 钢琴 / 编曲　｜　*Voice, dance, speech, acting, piano, arranging.*
+- **开源**　*Open source*　读仓库 → 提 PR；修 bug / 补文档　｜　*Reading repos → opening PRs; bug fixes and docs.*
+- **阅读与写作**　*Reading & writing*　读书札记；小说在写　｜　*Book notes; fiction in progress.*
 
 <p><img src="assets/head/writing.png?v=6" height="36" alt="Writing and Notes"></p>
 
-- **小说、随笔与知乎回答**　*Fiction, essays, Zhihu answers*　→　[写作](https://tianjinhan.com/writing)
-- **短句与札记**　*Notes and fragments*　→　[随想](https://tianjinhan.com/thoughts)
-- **校园活动与志愿现场**　*Campus, volunteering, the everyday*　→　[生活](https://tianjinhan.com/life)
+- **小说、随笔与知乎回答**　*Fiction, essays, Zhihu answers*　→　[Writing](https://tianjinhan.com/writing)
+- **短句与札记**　*Notes and fragments*　→　[Thoughts](https://tianjinhan.com/thoughts)
+- **校园活动与志愿现场**　*Campus, volunteering, the everyday*　→　[Life](https://tianjinhan.com/life)
 
 <p><img src="assets/head/contact.png?v=6" height="36" alt="Get in Touch"></p>
 
