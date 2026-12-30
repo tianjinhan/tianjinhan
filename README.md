@@ -37,8 +37,8 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 | Category | Stack |
 |:--|:--|
 | **数学 Mathematics** | `NumPy` `Matplotlib` `FFT` `Group theory` `Game tree search` |
-| **声音与音乐 Sound** | `Web Audio` `GarageBand` `Audio visualisation` `Cymatics` |
-| **图形与 3D Graphics** | `Three.js` `Blender` `Canvas 2D` `SVG` |
+| **声音 Sound** | `Web Audio` `GarageBand` `Audio visualisation` `Cymatics` |
+| **图形 Graphics** | `Three.js` `Blender` `Canvas 2D` `SVG` |
 | **前端 Front end** | `HTML/CSS/JS` `Tailwind` `Figma` |
 | **数据 Data** | `Python` `Jupyter` `Pillow` `OpenCV` |
 | **工程 Engineering** | `Git` `GitHub Actions` `ESLint` `Prettier` `pytest` `nginx` `ffmpeg` |
