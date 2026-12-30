@@ -95,7 +95,7 @@ All 27 live in the works index, filterable by discipline.
 
 ---
 
-<p align="center"><img src="assets/head/foot.png?v=6" height="58" alt="Turning maths into art, and life into record."></p>
+<p align="center"><img src="assets/head/foot.png?v=7" height="51" alt="Turning technology into art, and life into record."></p>
 
 <p align="center">
   <img height="26" src="https://komarev.com/ghpvc/?username=tianjinhan&label=VISITS&color=8FA98A&style=for-the-badge" alt="visits">
