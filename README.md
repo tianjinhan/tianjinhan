@@ -36,11 +36,11 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 
 | Category | Stack |
 |:--|:--|
-| **数学 Math** | `NumPy` `Matplotlib` `FFT` `Group theory` `Game trees` |
+| **数学 Math** | `NumPy` `SciPy` `SymPy` `FFT` `Group theory` `Game trees` |
 | **声音 Sound** | `Web Audio` `GarageBand` `Audio visualisation` `Cymatics` |
 | **图形 Graphics** | `Three.js` `WebGL` `Blender` `Canvas 2D` `SVG` |
 | **前端 Front end** | `TypeScript` `React` `HTML/CSS/JS` `Tailwind` `esbuild` `Figma` |
-| **数据 Data** | `Python` `Jupyter` `Pillow` `OpenCV` `Dexie` `WebDAV` |
+| **数据 Data** | `Python` `Pandas` `Matplotlib` `Jupyter` `Pillow` `OpenCV` `Dexie` `WebDAV` |
 | **语言 Languages** | `Go` `C++` `Node` `PostgreSQL` |
 | **部署 Deployment** | `nginx` `Docker` `Kubernetes` `systemd` `GitHub Actions` |
 | **工程 Engineering** | `Git` `ESLint` `Prettier` `Vitest` `pytest` `ffmpeg` |
