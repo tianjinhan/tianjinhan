@@ -38,11 +38,13 @@ I believe abstract ideas shouldn't live only in formulas and jargon. Most of wha
 |:--|:--|
 | **数学 Math** | `NumPy` `Matplotlib` `FFT` `Group theory` `Game trees` |
 | **声音 Sound** | `Web Audio` `GarageBand` `Audio visualisation` `Cymatics` |
-| **图形 Graphics** | `Three.js` `Blender` `Canvas 2D` `SVG` |
-| **前端 Front end** | `HTML/CSS/JS` `Tailwind` `Figma` |
-| **数据 Data** | `Python` `Jupyter` `Pillow` `OpenCV` |
-| **工程 Engineering** | `Git` `GitHub Actions` `ESLint` `Prettier` `pytest` `nginx` `ffmpeg` |
-| **在学 Learning** | `C++` `Node` `PostgreSQL` `Data Structures` |
+| **图形 Graphics** | `Three.js` `WebGL` `Blender` `Canvas 2D` `SVG` |
+| **前端 Front end** | `TypeScript` `React` `HTML/CSS/JS` `Tailwind` `esbuild` `Figma` |
+| **数据 Data** | `Python` `Jupyter` `Pillow` `OpenCV` `Dexie` `WebDAV` |
+| **语言 Languages** | `Go` `C++` `Node` `PostgreSQL` |
+| **部署 Deployment** | `nginx` `Docker` `Kubernetes` `systemd` `GitHub Actions` |
+| **工程 Engineering** | `Git` `ESLint` `Prettier` `Vitest` `pytest` `ffmpeg` |
+| **在学 Learning** | `Data Structures` `Algorithms` |
 
 <p><img src="assets/head/works.png?v=6" height="36" alt="Selected Works"></p>
 
