@@ -5,7 +5,11 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/tianjinhan0302/"><img src="https://img.shields.io/badge/LinkedIn-JinhanTian-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;
   <a href="https://tianjinhan.com"><img src="https://img.shields.io/badge/Website-tianjinhan.com-5F7A5A?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>&nbsp;
+  <a href="https://www.youtube.com/@rachel_jinhantian"><img src="https://img.shields.io/badge/YouTube-%40rachel__jinhantian-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>&nbsp;
+  <a href="https://x.com/tianjinhan0302"><img src="https://img.shields.io/badge/X-%40tianjinhan0302-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>&nbsp;
+  <a href="https://www.facebook.com/profile.php?id=61570215257737"><img src="https://img.shields.io/badge/Facebook-JinhanTian-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>&nbsp;
   <a href="https://www.zhihu.com/people/JinhanTian"><img src="https://img.shields.io/badge/Zhihu-JinhanTian-0084FF?style=flat-square&logo=zhihu&logoColor=white" alt="Zhihu"></a>&nbsp;
   <a href="https://space.bilibili.com/3546972759787689"><img src="https://img.shields.io/badge/Bilibili-JinhanTian-FB7299?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili"></a>&nbsp;
   <a href="https://www.xiaohongshu.com/user/profile/696313bc000000001401785c"><img src="https://img.shields.io/badge/RED-JinhanTian-FF2442?style=flat-square&logo=xiaohongshu&logoColor=white" alt="Xiaohongshu"></a>&nbsp;
