@@ -12,7 +12,7 @@
   <a href="mailto:hi@tianjinhan.com"><img src="https://img.shields.io/badge/Email-hi%40tianjinhan.com-6E8A69?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p><img src="assets/head/hello.png?v=6" height="36" alt="About Me：I'm JinhanTian"></p>
+<p><img src="assets/head/hello.png?v=8" height="36" alt="About Me｜I’m JinhanTian, from Shanghai, China"></p>
 
 上海，高二学生。做数学建模、跨学科研究与计算机开发：用计算把艺术和科学讲清楚，再把想法做成能点开的作品。未来想读数学、计算机与艺术科技的交叉方向。
 
