@@ -91,9 +91,9 @@ A high-school student in Shanghai, class of 2028. I work across mathematical mod
 - **[Digital Tree Rings](https://tianjinhan.com/digitrail/)**　五十五个节点，从帕斯卡的齿轮加法器到口袋里的这块玻璃　｜　*Fifty-five nodes, from Pascal's gear-driven adder to the glass in your pocket.*
 - **[Debate Floor](https://tianjinhan.com/debate/)**　和一个会出招的对手辩三轮，交卷后给一份判词　｜　*Three rounds against an opponent that hits back, then a written verdict.*
 
-27 部作品全集在[作品页](https://tianjinhan.com/works)，从数学、音乐到设计、游戏，按门类筛选。
+27 部作品全集见 **[Works](https://tianjinhan.com/works)**：从数学、音乐到设计、游戏，按门类筛选。
 
-All 27 live in the works index, filterable by discipline.
+All 27 works live in **[Works](https://tianjinhan.com/works)** — filter by field, from maths and music to design and games.
 
 <p><img src="assets/head/now.png?v=6" height="36" alt="What I’m Doing Now"></p>
 
