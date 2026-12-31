@@ -63,33 +63,33 @@ A high-school student in Shanghai, class of 2028. I work across mathematical mod
 
 <p><img src="assets/head/g-math.png?v=6" height="30" alt="Math and Algorithms"></p>
 
-- **[音数之境](https://tianjinhan.com/musicmath/)**　*MusicMath Realm*　傅里叶变换听见音色，伯恩赛德引理数清旋律，再映射到效价—唤醒度平面　｜　*Fourier turns timbre into numbers, Burnside's lemma counts the melodies, and both land on a valence–arousal plane.*
-- **[华夏数韵 · 数学星河](https://tianjinhan.com/huaxia/)**　输入名字得到藏头诗，点开祖冲之、刘徽、秦九韶走进割圆术与大衍求一术　｜　*Type a name and get an acrostic, then follow Zu Chongzhi, Liu Hui and Qin Jiushao through circle-cutting and the Great Extension method.*
-- **[弈境](https://tianjinhan.com/go/)**　*Go Realm*　9／13／19 路棋盘，禁自杀、打劫、全局同形都实现了　｜　*9×9, 13×13 and 19×19 boards, with suicide, ko and superko all enforced.*
-- **[星际迷宫 · 夺宝航线](https://tianjinhan.com/starhunt/)**　*Star Maze Heist*　六十一格六边形音乐厅，三个声源沿六个方向送声　｜　*A 61-cell hexagonal concert hall where three sources send sound along six directions.*
-- **[指尖 · 点出来的舆图](https://tianjinhan.com/fingertip/)**　输入地名，391 座地级市一块块染成朱色　｜　*Type a place name and 391 prefecture-level cities are dyed vermilion, one by one.*
-- **[猜铁上海](https://tianjinhan.com/metro/)**　*Metro Guess*　每天一个地铁站，六次机会，六条线索　｜　*One station a day, six guesses, six clues.*
+- **[MusicMath Realm](https://tianjinhan.com/musicmath/)**　傅里叶变换听见音色，伯恩赛德引理数清旋律，再映射到效价—唤醒度平面　｜　*Fourier turns timbre into numbers, Burnside's lemma counts the melodies, and both land on a valence–arousal plane.*
+- **[Rhymes of Huaxia](https://tianjinhan.com/huaxia/)**　输入名字得到藏头诗，点开祖冲之、刘徽、秦九韶走进割圆术与大衍求一术　｜　*Type a name and get an acrostic, then follow Zu Chongzhi, Liu Hui and Qin Jiushao through circle-cutting and the Great Extension method.*
+- **[Go Realm](https://tianjinhan.com/go/)**　9／13／19 路棋盘，禁自杀、打劫、全局同形都实现了　｜　*9×9, 13×13 and 19×19 boards, with suicide, ko and superko all enforced.*
+- **[Star Maze Heist](https://tianjinhan.com/starhunt/)**　六十一格六边形音乐厅，三个声源沿六个方向送声　｜　*A 61-cell hexagonal concert hall where three sources send sound along six directions.*
+- **[Fingertip Atlas](https://tianjinhan.com/fingertip/)**　输入地名，391 座地级市一块块染成朱色　｜　*Type a place name and 391 prefecture-level cities are dyed vermilion, one by one.*
+- **[Metro Guess](https://tianjinhan.com/metro/)**　每天一个地铁站，六次机会，六条线索　｜　*One station a day, six guesses, six clues.*
 
 <p><img src="assets/head/g-3d.png?v=6" height="30" alt="Spatial and Interactive Storytelling"></p>
 
-- **[在上海的一天](https://tianjinhan.com/popupbook/)**　*A Day in Shanghai*　十四幕水彩纸雕立体书，翻页时纸会压平、卷曲、层层弹起　｜　*Fourteen watercolour pop-up scenes; turn a page and the paper flattens, curls, then springs back layer by layer.*
-- **[小王子 · 星辰之旅](https://tianjinhan.com/littleprince/)**　*The Little Prince: Among the Stars*　走进 B-612，替玫瑰找水，清扫火山　｜　*Land on B-612, fetch water for the rose, clear the volcanoes.*
-- **[胡桃夹子与四个王国](https://tianjinhan.com/nutcracker/)**　*The Nutcracker and the Four Realms*　排七步捕鼠机关，答三问取得星形钥匙　｜　*Lay a seven-step mousetrap and answer three questions to earn the star-shaped key.*
-- **[爱丽丝 · 梦游仙境](https://tianjinhan.com/aliceinwonderland/)**　*Alice's Adventures in Wonderland*　跟着怀表白兔跳进兔子洞，亲手触发十二段奇遇　｜　*Follow the white rabbit down the hole and set off all twelve encounters with your own hands.*
-- **[湖畔的玻璃花房](https://tianjinhan.com/glasshouse/)**　*Under Glass*　能走进去的 3D 水彩花园，26 种花草可亲手种下　｜　*A walk-in 3D watercolour garden where you plant all 26 species yourself.*
+- **[A Day in Shanghai](https://tianjinhan.com/popupbook/)**　十四幕水彩纸雕立体书，翻页时纸会压平、卷曲、层层弹起　｜　*Fourteen watercolour pop-up scenes; turn a page and the paper flattens, curls, then springs back layer by layer.*
+- **[The Little Prince: Among the Stars](https://tianjinhan.com/littleprince/)**　走进 B-612，替玫瑰找水，清扫火山　｜　*Land on B-612, fetch water for the rose, clear the volcanoes.*
+- **[The Nutcracker and the Four Realms](https://tianjinhan.com/nutcracker/)**　排七步捕鼠机关，答三问取得星形钥匙　｜　*Lay a seven-step mousetrap and answer three questions to earn the star-shaped key.*
+- **[Alice's Adventures in Wonderland](https://tianjinhan.com/aliceinwonderland/)**　跟着怀表白兔跳进兔子洞，亲手触发十二段奇遇　｜　*Follow the white rabbit down the hole and set off all twelve encounters with your own hands.*
+- **[Under Glass](https://tianjinhan.com/glasshouse/)**　能走进去的 3D 水彩花园，26 种花草可亲手种下　｜　*A walk-in 3D watercolour garden where you plant all 26 species yourself.*
 
 <p><img src="assets/head/g-sound.png?v=6" height="30" alt="Sound and Music"></p>
 
-- **[Before the Snow](https://tianjinhan.com/music)**　*雪落之前*　4′17″ 纯音乐，写一场从未来到的雪　｜　*A 4′17″ instrumental about a snow that never comes.*
-- **[听砂](https://tianjinhan.com/cymatics/)**　*Cymatics*　一块金属板、一点细砂、一个音，砂粒自己排成对称花纹　｜　*A metal plate, a pinch of fine sand, one tone: the grains arrange themselves into symmetry.*
-- **[织声](https://tianjinhan.com/soundweave/)**　*Soundweave*　在格子里放下音符，它长成一幅画　｜　*Drop notes into a grid and they grow into a painting.*
-- **[声窟](https://tianjinhan.com/shengku/)**　*The Vault*　把录音交出去，它变成一座得提着灯走的石窟　｜　*Hand over a recording and it becomes a cave you have to walk through with a lamp.*
-- **[反相](https://tianjinhan.com/antiphase/)**　*ANTIPHASE*　晚班四小时切成十六格，靠墙喘口气也算一格　｜　*A four-hour night shift cut into sixteen slots; catching your breath against the wall counts as one.*
+- **[Before the Snow](https://tianjinhan.com/music)**　4′17″ 纯音乐，写一场从未来到的雪　｜　*A 4′17″ instrumental about a snow that never comes.*
+- **[Cymatics](https://tianjinhan.com/cymatics/)**　一块金属板、一点细砂、一个音，砂粒自己排成对称花纹　｜　*A metal plate, a pinch of fine sand, one tone: the grains arrange themselves into symmetry.*
+- **[Soundweave](https://tianjinhan.com/soundweave/)**　在格子里放下音符，它长成一幅画　｜　*Drop notes into a grid and they grow into a painting.*
+- **[The Vault](https://tianjinhan.com/shengku/)**　把录音交出去，它变成一座得提着灯走的石窟　｜　*Hand over a recording and it becomes a cave you have to walk through with a lamp.*
+- **[ANTIPHASE](https://tianjinhan.com/antiphase/)**　晚班四小时切成十六格，靠墙喘口气也算一格　｜　*A four-hour night shift cut into sixteen slots; catching your breath against the wall counts as one.*
 
 <p><img src="assets/head/g-ai.png?v=6" height="30" alt="Code, Machines and Science"></p>
 
-- **[数字年轮 · 计算与网络简史](https://tianjinhan.com/digitrail/)**　五十五个节点，从帕斯卡的齿轮加法器到口袋里的这块玻璃　｜　*Fifty-five nodes, from Pascal's gear-driven adder to the glass in your pocket.*
-- **[辩台 · 每日一题](https://tianjinhan.com/debate/)**　和一个会出招的对手辩三轮，交卷后给一份判词　｜　*Three rounds against an opponent that hits back, then a written verdict.*
+- **[Digital Tree Rings](https://tianjinhan.com/digitrail/)**　五十五个节点，从帕斯卡的齿轮加法器到口袋里的这块玻璃　｜　*Fifty-five nodes, from Pascal's gear-driven adder to the glass in your pocket.*
+- **[Debate Floor](https://tianjinhan.com/debate/)**　和一个会出招的对手辩三轮，交卷后给一份判词　｜　*Three rounds against an opponent that hits back, then a written verdict.*
 
 27 部作品全集在[作品页](https://tianjinhan.com/works)，从数学、音乐到设计、游戏，按门类筛选。
 
