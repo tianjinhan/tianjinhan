@@ -14,13 +14,22 @@
 
 <p><img src="assets/head/hello.png?v=6" height="36" alt="About Me：I'm JinhanTian"></p>
 
-上音实验附中 2025 级高中生，学表演与音乐剧，也学数学、写代码。日常做三件事：把数学讲成能看懂的东西，把音乐写成能听的东西，把想法做成能点开的网页。
+上海，高二学生。做数学建模、跨学科研究与计算机开发：用计算把艺术和科学讲清楚，再把想法做成能点开的作品。未来想读数学、计算机与艺术科技的交叉方向。
 
-A high-school student in Shanghai, class of 2028. I study acting and musical theatre, and maths and code as well. I turn maths into something you can see, music into something you can hear, and ideas into pages you can open.
+A high-school student in Shanghai, class of 2028. I work across mathematical modelling, interdisciplinary research and software development: using computation to make art and science legible, then turning ideas into pages you can open. Next stop: maths, computer science, and the places where they meet art.
 
-我大概相信一件事，抽象的概念不该只活在公式和术语里。所以作品大多是互动页面，打开就能玩，玩完就懂。
-
-I believe abstract ideas shouldn't live only in formulas and jargon. Most of what I make is interactive: open it, play with it, and it clicks.
+- **在读**　*Enrollment*　上海音乐学院附属安师实验中学 2025 级（2028 届）｜文化课 数学 · 英语 · 物理 · 历史 · 化学 · 地理｜艺术专业 声乐 · 台词 · 舞蹈 · 表演 · 音乐剧 · 播音主持　｜　*Shanghai Conservatory of Music Affiliated Anshi Experimental Senior High School, class of 2025 (2028). Coursework: maths, English, physics, history, chemistry, geography. Studio training: voice, speech, dance, acting, musical theatre, bilingual hosting.*
+- **科研**　*Research*　上海大学数学实践工作站 高中研究员，在孙孟峰副教授、涂一辉老师指导下完成「基于频谱—组合双驱动的音乐智能学习系统——数学在跨学科学习工具中的落地实践」｜2026.08–10 在上海大学三轮答辩｜获评上海市青少年科学创新实践工作站优秀学员　｜　*High-school researcher at the Shanghai University Maths Practice Station. Under Assoc. Prof. Sun Mengfeng and Mr. Tu Yihui I completed a dual-driven music learning system that puts maths to work inside an interdisciplinary learning tool: three defence rounds at Shanghai University, Aug–Oct 2026, and an Outstanding Student award from the Shanghai Youth Science Innovation Practice Station.*
+- **称号**　*Appointments*　上海市青少年科学研究院 研究员 · 上海市青少年工程院 研究员 · 上海大学数学实践工作站 高中研究员 · AIGVerse 人工智能社社长 · 智创 × 知春新芽未来科技营 营员　｜　*Researcher, Shanghai Youth Academy of Sciences · Researcher, Shanghai Youth Engineering Academy · High-school researcher, Shanghai University Maths Practice Station · President, AIGVerse AI Society · Participant, Zhichuang × Zhichun Future Tech Camp.*
+- **作品**　*Works*　2022 年 6 月起陆续做互动作品，表达本身就是研究：把数学建模、声音、3D、AI 做成能点开的东西；选题、前端、后端到上线一手做完，也常与 AI agent 结对推进　｜　*Interactive pieces since June 2022 — making is how I research: mathematical modelling, sound, 3D and AI turned into things you can open. I take each one from idea to front end, back end and deployment myself, often pair-programming with an AI agent.*
+- **开源**　*Open source*　blink-gate（Go，nginx 前按请求放行、挑战或拒绝的策略网关）· marklet（TypeScript，本地优先网页剪藏，Manifest V3 ＋ WebDAV）；会继续开源新工具，也给别人的仓库提 PR、补文档　｜　*blink-gate (Go; a policy gate in front of nginx that allows, challenges or refuses each request) · marklet (TypeScript; a local-first web clipper on Manifest V3 and WebDAV). More tools to come, plus PRs and docs for other people's repos.*
+- **音乐**　*Music*　声乐（美声、音乐剧 Mix 混声）· 上海音乐学院少儿歌唱十级 · 上海市小音乐家展演金奖 · 校外公益音乐剧社创办者　｜　*Voice, in bel canto and the musical-theatre mix · Grade 10, Shanghai Conservatory children's singing · Gold award, Shanghai Young Musicians showcase · Founder of an out-of-school musical-theatre charity troupe.*
+- **书法**　*Calligraphy*　普陀区翰墨轩书法艺术团 艺术骨干、优秀团员 · 第二届、第四届少儿书画展赛 市一等奖与二等奖　｜　*Core and outstanding member, Hanmoxuan Calligraphy Troupe, Putuo District · First and second prizes at the 2nd and 4th Shanghai Children's Calligraphy and Painting Exhibitions.*
+- **主持**　*Hosting*　中英双语主持　｜　*Bilingual Chinese–English hosting.*
+- **荣誉**　*Honours*　上海市「学雷」奖学金（2024）·「中国 100」第十七期优秀学员 · 上海青年汇智团第七期优秀学员 · 上海青少年活动中心星耀 SYC 分享嘉宾 · 普陀区初中社会实践活动优秀营员 · 校优秀学生干部骨干　｜　*Xue Lei Scholarship, Shanghai, 2024 · Outstanding student, China 100 cohort 17 · Outstanding trainee, Shanghai Youth Think Tank cohort 7 · Guest speaker, Xingyao SYC, Shanghai Youth Activity Centre · Outstanding camper, Putuo junior-high social practice · Outstanding student leader, school level.*
+- **经历**　*Experience*　第 22 届上海书展 荐读人 ·《青年π》栏目 人物采编实习生　｜　*Recommending reader, 22nd Shanghai Book Fair · Profile-writing intern, the Youth π column.*
+- **公益**　*Service*　志愿服务 1000 小时＋：社区数字素养与英语课、特殊儿童音乐剧教学、2026 赛季 Robotex 亚总赛、徐汇区斜土街道社区卫生服务中心、上海第三届生态环保艺术节　｜　*1000+ hours of volunteering: digital-literacy and English classes in the community, musical-theatre teaching for children with special needs, Robotex Asia 2026, Xuhui Xietu community health centre, and the 3rd Shanghai Eco-Environmental Art Festival.*
+- **写作**　*Writing*　小说、文字档案　→　[Writing](https://tianjinhan.com/writing)　｜　*Fiction and written archives.*
 
 个人站 Personal site → **[tianjinhan.com](https://tianjinhan.com)**
 
